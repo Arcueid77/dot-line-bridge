@@ -1,6 +1,6 @@
 {
-  "sha256": "93f568b67ac90795231e719559c7eab38e4630141adeb256c87bc58277ff6166",
+  "sha256": "2cada5d270d61261b9d42d525e0ca1bf21722edd00b679bdb813cf203a3efbe6",
   "version": "0.15.0",
   "package": "@dot-bridge/core",
-  "source_revision": "5a6543a23682af219426131c5b6d5892a3ed355b"
+  "source_revision": "d9c8701f9009ecda6df7c5d9c4d66843436ca5f2"
 }
