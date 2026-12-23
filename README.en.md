@@ -21,6 +21,8 @@ Use the unified entry for persistent services and the single Tunnel target. Pres
 
 Read owner text, images, audio and files, up to 5 MiB per attachment. Text files include bounded UTF-8/UTF-16 excerpts; protected Linux processing can add PDF/Office extraction and optional transcription. Original bytes remain available. External-hosted content, stickers and locations expose type information only.
 
+Use `get_line_attachment` to read more text by `text_offset`, PDF pages or Office XML parts. With local Whisper enabled, use `start_ms` and `duration_ms` for audio. Keep the original `message_id` and `attachment_index` and pass every field from `next` into the next call. Stop when access expires or `next` is absent.
+
 LINE's reply token is single-use. The bridge leaves a margin of about 55 seconds and requires the final reply in that window. Complete text is limited to 20,000 characters, split into at most five messages in one final request.
 
 Text is the default reply. An explicitly approved [temporary media host](docs/media-hosting.en.md) adds JPEG/PNG images up to 1 MiB and M4A audio up to 60 seconds/5 MiB, with at most 5,000 caption characters. Source-attachment replies reuse the original image/audio by index. LINE has no generic outgoing file message.

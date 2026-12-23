@@ -7,9 +7,11 @@ LINE retrieves outgoing media through HTTPS. The optional host keeps the tempora
 | Reply | Bounds |
 | --- | --- |
 | Image | JPEG/PNG, at most 1 MiB; same object serves as preview |
-| Audio | Existing M4A, at most 60 seconds and 5 MiB |
+| Audio | M4A, at most 60 seconds and 5 MiB |
 | Caption | At most 5,000 characters in the same final request |
 | Generic file | Not available through LINE Messaging API |
+
+Convert existing WAV, SILK or MP3 files to M4A before sending. When local synthesis is enabled, `reply_line_speech` produces M4A and uses this same temporary host and limits.
 
 ## Approved configuration
 
